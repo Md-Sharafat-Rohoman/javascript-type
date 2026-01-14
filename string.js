@@ -53,3 +53,11 @@ console.log(fruitArray[0]); // আউটপুট: Mango
 let messages = "I love Python!";
 let newMessage = messages.replace("Python", "JavaScript");
 console.log(newMessage); // আউটপুট: I love JavaScript!
+
+
+
+// Example: Date String Splitting
+let date = "2026-01-14";
+let parts = date.split("-"); 
+console.log(parts); // ["2026", "01", "14"]
+console.log("বছর হলো: " + parts[0]); // বছর হলো: 2026
