@@ -12,7 +12,7 @@ let x = 10;
 let y = 3;
 console.log(x + y); // যোগ: 13
 console.log(x - y); // বিয়োগ: 7
-console.log(x * y); // গুণ: 30
+console.log(x * y); // গুণ: 30 
 console.log(x / y); // ভাগ: 3.333...
 console.log(x % y); // ভাগশেষ (Remainder): 1
 
